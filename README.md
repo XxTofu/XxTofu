@@ -1,6 +1,6 @@
 # Hi 👋, I'm Ray
 
-### Cybersecurity student & NixOS enthusiast
+### Cybersecurity student
 ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![C#](https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=csharp&logoColor=239120) ![NixOS](https://img.shields.io/badge/NixOS-161B22?style=flat-square&logo=nixos&logoColor=5277C3) ![Debian](https://img.shields.io/badge/Debian-161B22?style=flat-square&logo=debian&logoColor=A81D33) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26)
 
 
