@@ -29,6 +29,6 @@
 | **[MyBot](https://github.com/XxTofu/MyBot)** | Personal bot project / experiments | Python |
 
 
-### Connect With Me
+### Portfolio
 - 🌐 Portfolio: [ray-portfolio-link](ray.jp.net)
 
