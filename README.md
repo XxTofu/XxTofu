@@ -30,5 +30,5 @@
 
 
 ### Portfolio
-- 🌐 Portfolio: [ray-portfolio-link](ray.jp.net)
+- 🌐 Portfolio: [portfolio-link](https://ray.jp.net/)
 
